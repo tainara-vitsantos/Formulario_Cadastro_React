@@ -1,0 +1,132 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Página */
+body {
+    background: linear-gradient(135deg, #f4f6fb, #e9ecf5);
+}
+
+/* Container do formulário */
+form {
+    width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Animação leve */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Título */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 18px;
+    font-weight: 600;
+    color: #444;
+}
+
+/* Inputs */
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+/* Focus bonito */
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.15);
+}
+
+/* Textarea */
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Checkbox alinhado */
+label input[type="checkbox"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+/* Botão (agora compatível com Button.jsx) */
+button {
+    width: 100%;
+    margin-top: 20px;
+    background-color: #6c63ff;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+/* Hover botão */
+button:hover {
+    background-color: #574fd6;
+    transform: translateY(-1px);
+}
+
+/* Botão desabilitado */
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Mensagens */
+.erro {
+    color: #e63946;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.sucesso {
+    color: #2a9d8f;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Responsivo */
+@media (max-width: 520px) {
+    form {
+        width: 90%;
+        padding: 20px;
+    }
+}

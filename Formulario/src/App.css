@@ -1,0 +1,27 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  background: radial-gradient(circle at top, rgba(170, 59, 255, 0.12), transparent 35%),
+    linear-gradient(180deg, #f7f8fc 0%, #eef1f8 100%);
+}
+
+.app-card {
+  width: min(550px, 100%);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 28px;
+  box-shadow: 0 30px 60px rgba(15, 23, 42, 0.08);
+  padding: 2rem;
+  backdrop-filter: blur(8px);
+}
+
+.app-card h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  letter-spacing: -0.05em;
+  color: var(--text-h);
+  text-align: center;
+}
